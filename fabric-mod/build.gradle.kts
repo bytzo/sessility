@@ -1,5 +1,5 @@
 plugins {
-	id("net.fabricmc.fabric-loom").version("1.18.2")
+	id("net.fabricmc.fabric-loom").version("1.20.2")
 }
 
 group = "net.bytzo"
