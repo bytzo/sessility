@@ -5,7 +5,7 @@ import java.util.Properties;
 import com.google.gson.JsonSyntaxException;
 import com.mojang.serialization.JsonOps;
 import net.minecraft.ChatFormatting;
-import net.minecraft.core.RegistryAccess;
+import net.minecraft.core.HolderGetter.Provider;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.ComponentSerialization;
 import net.minecraft.network.chat.TextColor;
@@ -37,7 +37,7 @@ public class SessilityProperties extends Settings<SessilityProperties> {
 	}
 
 	@Override
-	protected SessilityProperties reload(RegistryAccess registryAccess, Properties properties) {
+	protected SessilityProperties reload(Provider registryAccess, Properties properties) {
 		return new SessilityProperties(properties);
 	}
 
