@@ -17,7 +17,7 @@
 	"depends": {
 		"fabricloader": ">=0.20.1",
 		"java": ">=25",
-		"minecraft": "26.4",
+		"minecraft": "26.4.1",
 		"mixinextras": ">=0.5.5"
 	},
 	"name": "Sessility",
